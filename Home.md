@@ -1,7 +1,7 @@
 Welcome to the imgur-Extension wiki!
 
 ## Using Custom API Keys
-Due to the popularity of this extension, 
+Due to the popularity of this extension, daily and monthly usage limits have become a problem. In order to alleviate this you may wish to create a personal API key for the extension to use in order to increase your personal daily usage limits.
 
 To get started, first visit [this page](https://api.imgur.com/oauth2/addclient) and enter a name for the extension. I recommend something simple like "imgur extension". Leave the checkbox for "OAuth 2 authorization with a callback URL" selected and enter one of the following depending on your browser under Authorization callback URL.
 
